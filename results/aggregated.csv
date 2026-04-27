@@ -1,0 +1,4 @@
+condition,offline_acc,offline_balanced,online_single,online_bal_single,val_max_per_fold,paper_table1
+overt,62.5,55.6,42.4,39.0,70.2,94.6
+minimally overt,58.5,54.9,43.9,38.1,67.2,94.9
+covert,41.3,33.4,22.8,19.0,53.3,91.1

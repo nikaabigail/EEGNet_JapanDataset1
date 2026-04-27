@@ -1,0 +1,11 @@
+subject,date,idx,task,offline_acc,offline_balanced,online_single,online_bal_single,train_max_avg,val_max_avg
+subject1,20230511,1,minimally overt,66.00,66.00,44.62,34.03,72.22,73.00
+subject1,20230529,1,overt,57.00,56.33,34.20,33.68,68.56,63.00
+subject1,20230529,2,covert,35.00,35.00,19.60,16.21,54.67,48.00
+subject2,20230512,1,minimally overt,59.00,52.00,47.80,46.25,71.89,67.00
+subject2,20230512,2,overt,74.00,72.33,55.69,54.95,79.22,83.00
+subject2,20230516,1,covert,43.00,34.33,25.40,22.57,56.33,56.00
+subject3,20230523,1,overt,56.55,38.00,37.20,28.33,69.31,64.45
+subject3,20230523,2,minimally overt,73.00,69.67,52.00,48.65,82.89,79.00
+subject3,20230524,1,covert,46.00,30.92,23.40,18.16,59.11,56.00
+subject3,20230524,2,minimally overt,28.00,24.00,26.80,19.13,59.22,44.00

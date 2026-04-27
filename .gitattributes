@@ -1,0 +1,29 @@
+# Принудительный LF для всех текстовых файлов
+* text=auto eol=lf
+
+# PowerShell и Windows-специфичные — CRLF
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Бинарные
+*.pth binary
+*.pkl binary
+*.npy binary
+*.pt binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.gz binary
+*.zip binary
+
+# Если решите подключить Git LFS — раскомментируйте:
+# *.pth filter=lfs diff=lfs merge=lfs -text
+# *.pkl filter=lfs diff=lfs merge=lfs -text
+# *.npy filter=lfs diff=lfs merge=lfs -text
+# *.pt filter=lfs diff=lfs merge=lfs -text
+
+# Линтер — игнорировать diff в lockfiles
+uv.lock linguist-generated=true
+poetry.lock linguist-generated=true
